@@ -1,0 +1,3 @@
+1. I intially made the repo on github and then connected my local repo to the remote repo. I then added a basic index html  file to main so that the two feature branches had something to build off of. I used git checkout -b to make and switch to the first feature branch, made and committed the changes necessary, and switched back to main using git checkout main so I could do the same thing again but for the second feature branch.
+2. I handled the merge changes by manually making sure I had the parts I wanted from each branch before I added and committed the index file.
+3. The pull request process allows for us to not merge something into a specific branch until the changed have been reviewed and are ready to be merged.
